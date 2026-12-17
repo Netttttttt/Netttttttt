@@ -13,7 +13,7 @@ Hola, soy Ernesto, pero puedes decirme Net. Soy desarrollador Odoo y full stack 
 
 Me gusta convertir procesos enredados en sistemas que la gente sí usa: que una venta, una factura y el inventario se entiendan entre sí sin que nadie copie datos a mano. También hago apps móviles y sitios web, y cuido los detalles que casi nadie nota, como que una página cargue rápido o que una app no gaste batería de más.
 
-[netttt.com](https://netttt.com) &nbsp; [LinkedIn](https://linkedin.com/in/ernesto-flores-cesareo) &nbsp; [Correo](mailto:netoflores189@gmail.com)
+[netttt.com](https://netttt.com) &nbsp; [LinkedIn](https://linkedin.com/in/ernesto-flores-cesareo) &nbsp; [Correo](mailto:ernesto@netttt.com)
 
 ## Habilidades
 
