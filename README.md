@@ -1,85 +1,72 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3a2a35,100:714B67&height=200&section=header&text=Ernesto%20Flores&fontSize=52&fontColor=e6edf3&fontAlignY=38&desc=Odoo%20Developer%20%C2%B7%20Web%20Apps&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
-</p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/portada-noche-celular.webp">
+  <source media="(max-width: 600px)" srcset="img/portada-dia-celular.webp">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="img/portada-noche-quieta.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="img/portada-dia-quieta.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="img/portada-noche.webp">
+  <img src="img/portada-dia.webp" alt="Ernesto Flores. Grabado de los volcanes Popocatépetl e Iztaccíhuatl vistos desde Puebla." width="100%">
+</picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=C9A2C0&center=true&vCenter=true&width=520&lines=Hola+%F0%9F%91%8B+soy+Net;Odoo+Developer+%7C+Python+%2B+PostgreSQL;M%C3%B3dulos+a+medida+%2B+integraciones+API;Web+apps+de+punta+a+punta;Construyo+ERPs+que+la+gente+s%C3%AD+usa;Puebla%2C+M%C3%A9xico+%F0%9F%87%B2%F0%9F%87%BD" alt="Typing SVG" />
-</p>
+## Acerca de mí
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=ffd343" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169e1" />
-  <img src="https://img.shields.io/badge/Odoo.sh-0d1117?style=flat-square&logo=odoo&logoColor=C9A2C0" />
-</p>
+Hola, soy Ernesto, pero puedes decirme Net. Soy desarrollador Odoo y full stack en Puebla, México.
 
----
+Me gusta convertir procesos enredados en sistemas que la gente sí usa: que una venta, una factura y el inventario se entiendan entre sí sin que nadie copie datos a mano. También hago apps móviles y sitios web, y cuido los detalles que casi nadie nota, como que una página cargue rápido o que una app no gaste batería de más.
 
-### 🧑‍💻 Sobre mí
+[netttt.com](https://netttt.com) &nbsp; [LinkedIn](https://linkedin.com/in/ernesto-flores-cesareo) &nbsp; [Correo](mailto:netoflores189@gmail.com)
 
-<table>
-<tr>
-<td width="55%" valign="top">
+## Habilidades
 
-Desarrollador **Odoo** y de **aplicaciones web** en Puebla, México.
-Me gusta convertir procesos de negocio en sistemas que la gente sí usa.
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/odoo-noche.svg"><img src="img/odoo-dia.svg" alt="Odoo" height="34"></picture>
 
-**Lo que hago**
-- 🧩 Módulos de Odoo a medida: modelos, vistas, QWeb, portales y reportes
-- 🔌 Integraciones con APIs externas y automatización de procesos
-- 🚀 Migraciones de versión y despliegues en Odoo.sh
-- 🏪 Implementaciones de Odoo para negocios: inventario, ventas y punto de venta
-- 🌐 Web apps: APIs REST, bases de datos SQL y frontend
+**Desarrollo:** ORM, vistas XML, QWeb y reportes PDF, OWL, wizards, acciones de servidor, Studio  
+**Aplicaciones:** ventas, contabilidad, inventario, compras, punto de venta, soporte, suscripciones, portal, tienda en línea  
+**Integraciones:** API REST, JSON-RPC, webhooks, CFDI 4.0  
+**Entorno:** Odoo 17 y 19, Enterprise, Odoo Online, Odoo.sh, migraciones, pruebas automatizadas
 
-</td>
-<td width="45%" valign="top">
+**Lenguajes**
 
-```python
-class Net(models.Model):
-    _name = 'res.developer'
-    _description = 'Odoo & Web Developer'
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="img/python-noche.svg"><img src="img/python-dia.svg" alt="Python" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/javascript-noche.svg"><img src="img/javascript-dia.svg" alt="JavaScript" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/typescript-noche.svg"><img src="img/typescript-dia.svg" alt="TypeScript" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/sql-noche.svg"><img src="img/sql-dia.svg" alt="SQL" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/php-noche.svg"><img src="img/php-dia.svg" alt="PHP" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/dart-noche.svg"><img src="img/dart-dia.svg" alt="Dart" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/kotlin-noche.svg"><img src="img/kotlin-dia.svg" alt="Kotlin" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/c-noche.svg"><img src="img/c-dia.svg" alt="C" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/cpp-noche.svg"><img src="img/cpp-dia.svg" alt="C++" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/html-noche.svg"><img src="img/html-dia.svg" alt="HTML" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/css-noche.svg"><img src="img/css-dia.svg" alt="CSS" height="30"></picture></p>
 
-    location = 'Puebla, MX'
-    focus = ['módulos a medida',
-             'integraciones API',
-             'web apps']
-    stack = ['python', 'odoo', 'postgresql',
-             'owl', 'qweb', 'js']
-```
+**Web y móvil**
 
-</td>
-</tr>
-</table>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="img/node-js-noche.svg"><img src="img/node-js-dia.svg" alt="Node.js" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/react-native-noche.svg"><img src="img/react-native-dia.svg" alt="React Native" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/expo-noche.svg"><img src="img/expo-dia.svg" alt="Expo" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/flutter-noche.svg"><img src="img/flutter-dia.svg" alt="Flutter" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/wordpress-noche.svg"><img src="img/wordpress-dia.svg" alt="WordPress" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/android-noche.svg"><img src="img/android-dia.svg" alt="Android" height="30"></picture></p>
 
----
+**Datos**
 
-### 🛠️ Tech Stack
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="img/postgresql-noche.svg"><img src="img/postgresql-dia.svg" alt="PostgreSQL" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/mysql-noche.svg"><img src="img/mysql-dia.svg" alt="MySQL" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/sql-server-noche.svg"><img src="img/sql-server-dia.svg" alt="SQL Server" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/sqlite-noche.svg"><img src="img/sqlite-dia.svg" alt="SQLite" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/power-bi-noche.svg"><img src="img/power-bi-dia.svg" alt="Power BI" height="30"></picture></p>
 
-<p align="center">
-  <a href="https://www.odoo.com"><img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" height="48" /></a>
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,postgres,js,html,css,bootstrap,git,github,linux,docker,nginx,vscode&theme=dark&perline=12" />
-</p>
+**Nube y herramientas**
 
----
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="img/aws-noche.svg"><img src="img/aws-dia.svg" alt="AWS" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/cloudflare-noche.svg"><img src="img/cloudflare-dia.svg" alt="Cloudflare" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/firebase-noche.svg"><img src="img/firebase-dia.svg" alt="Firebase" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/docker-noche.svg"><img src="img/docker-dia.svg" alt="Docker" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/linux-mint-noche.svg"><img src="img/linux-mint-dia.svg" alt="Linux Mint" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/git-noche.svg"><img src="img/git-dia.svg" alt="Git" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/github-actions-noche.svg"><img src="img/github-actions-dia.svg" alt="GitHub Actions" height="30"></picture></p>
 
-### 📈 Actividad
+**IA y hardware**
 
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Netttttttt&theme=github_dark" />
-</p>
-
----
-
-### 🤝 Conecta conmigo
-
-<p align="center">
-  <a href="mailto:netofc715@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
-  <a href="https://github.com/Netttttttt"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:714B67,50:3a2a35,100:0d1117&height=110&section=footer" width="100%" />
-</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="img/claude-code-noche.svg"><img src="img/claude-code-dia.svg" alt="Claude Code" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/openai-api-noche.svg"><img src="img/openai-api-dia.svg" alt="OpenAI API" height="30"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/esp32-noche.svg"><img src="img/esp32-dia.svg" alt="ESP32" height="30"></picture></p>
